@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.msg{
+    margin-top: 0.7vmin;
+    
+}
+.win{
+    color: #b0313e;
+    font-size: 5vmin;
+    text-shadow: 5px 7px 1rem #b0313e;
+
+}
+.hide{
+    display: none;
+}
+#new-game{
+    padding: 1vmin 2vmin;
+    border: none;
+    border-radius: 2vmin;
+    font-size: 4vmin;
+    color:rgb(18, 233, 236) ;
+    background-color: rgb(128, 128, 128);
+    box-shadow: 0 0 1rem rgba(6, 212, 216, 0.4);
+    
+}
+.h1{
+    color: rgb(18, 233, 236);
+    font-size: 8vmin;
+    text-shadow: 0 0 2rem rgba(54, 237, 240, 0.7);
+}
+body{
+    background-color: #548687;
+    text-align: center;
+    
+}
+.container{
+    
+    height: 69vh;
+    display: flex;
+    justify-content: center; /*horizontal alignment wrt .container*/
+    align-items: center;    /*vertical alignment wrt .container*/
+    /* border: 1px solid black; */
+
+}
+.game{
+    height: 60vmin; /*1% of smaller dimension*/
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap; /* Boxes ko wrap karne ki ijazat dega, agar space kam ho to next line per shift honge, lekin unki width kam nahi hogi */
+    justify-content: center; /*horizontal alignment wrt .game*/
+    align-items: center;    /*vertical alignment wrt .game*/
+    gap: 1.5vmin;
+    /* border: 1px solid gray; */
+}
+.box{
+    
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.28);
+    font-size: 8vmin ;
+    color: #b0313e;
+    background-color: aliceblue;
+
+}
+#reset{
+    padding: 1vmin 2vmin;
+    border: none;
+    border-radius: 2vmin;
+    font-size: 4vmin;
+    color:rgb(18, 233, 236) ;
+    background-color: gray;
+    box-shadow: 0 0 1rem rgba(6, 212, 216, 0.4);
+}
